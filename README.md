@@ -47,3 +47,18 @@
 **Store Manager** — ANATRON FOOD SERVICES S.A. · *1996 – 1998 · Greece*
 - Managed sales and personnel training.
 - Achieved sales goals and managed hygiene training seminars.
+
+## Research
+**Knot Floer homology of mutant knots** (independent research, 2026)
+Conjecture (unproven): for Conway mutants, (t+1)^4 divides the difference
+of the Alexander-graded HFK ranks.
+- Note: https://doi.org/10.5281/zenodo.25653974
+- Code and data: https://github.com/gkaratzias/knotai-slice-genus-gap
+
+## Education
+- Master of Computer Applications (MCA), Web Intelligence, International Hellenic University, 2021–2024
+- Degree in Informatics, Hellenic Open University, 2011–2015
+- Engineering degree, Mechanical and Electrical Engineering, 1990–1994
+
+## Languages
+Greek (native), English (C2)
