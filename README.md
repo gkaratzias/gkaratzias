@@ -13,7 +13,7 @@
 - Software implementation: supported and optimized internal software applications to streamline administrative processes.
 - Technical collaboration: worked with technical teams on complex infrastructure challenges, prioritizing uptime and safety.
 
-**Electrician** — Hellenic Navy · *Dec 2023 – Feb 2026 · Greece*
+**Electrician** — Hellenic Navy · *Dec 2023 – Dec 2025 · Greece*
 - Maintenance and repair of electrical systems in naval base buildings.
 - Ensured proper operation of power distribution systems and supervised maintenance of electromechanical equipment.
 - Collaborated with technical teams to ensure safety and proper functioning of electromechanical equipment.
@@ -49,11 +49,11 @@
 - Achieved sales goals and managed hygiene training seminars.
 
 ## Research
-**Knot Floer homology of mutant knots** (independent research, 2026)
-Conjecture (unproven): for Conway mutants, (t+1)^4 divides the difference
-of the Alexander-graded HFK ranks.
-- Note: https://doi.org/10.5281/zenodo.25653974
-- Code and data: https://github.com/gkaratzias/knotai-slice-genus-gap
+**Knot Floer homology & peculiar modules** (independent research, 2026)
+- **Paper A (24-page preprint, Dec 2026):** *Parity, Rank, and Half-Width Laws for Peculiar Modules over F₂: Single-d₂ Vanishing and Γ₀(2)-Equivariant Structure* — DOI: [10.5281/zenodo.25798068](https://doi.org/10.5281/zenodo.25798068)
+- **Conway Mutation Preprint (v4.1, Dec 2026):** *On (t+1)⁴-Divisibility of Alexander-Collapsed Knot Floer Differences under Conway Mutation* (conjecture remains open) — DOI: [10.5281/zenodo.25770101](https://doi.org/10.5281/zenodo.25770101)
+- **Earlier notes (v1–v3.2):** Concept DOI: [10.5281/zenodo.25653974](https://doi.org/10.5281/zenodo.25653974)
+- **Code and data:** [github.com/gkaratzias/knotai-slice-genus-gap](https://github.com/gkaratzias/knotai-slice-genus-gap)
 
 ## Education
 - Master of Computer Applications (MCA), Web Intelligence, International Hellenic University, 2021–2024
