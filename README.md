@@ -6,7 +6,7 @@
 
 ### Experience
 
-**Electrician** — Hellenic Army · *Jan 2026 – present · Katerini, Central Macedonia, Greece*
+**Electrician** — Hellenic Army · *Jan 2026 – present · Central Macedonia, Greece*
 - Infrastructure & electrical maintenance: maintenance and repair of electrical systems and power distribution networks across office buildings and facilities.
 - Systems & network oversight: managed and maintained secure network infrastructures, ensuring data connectivity and troubleshooting hardware/software issues for administrative staff.
 - Facility operations: supervised operation and preventive maintenance of electromechanical equipment, ensuring safety and operational readiness of headquarters facilities.
